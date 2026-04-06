@@ -1,3 +1,7 @@
+# 🧹 CSV Cleaner Environment
+
+> ## OpenEnv Hackathon 2026 — Meta & Hugging Face
+
 ---
 title: CSV Cleaner Env
 emoji: 🧹
@@ -9,14 +13,8 @@ tags:
   - openenv
 ---
 
-# CSV Cleaner Environment
+## CSV Cleaner Environment that An OpenEnv environment where an AI agent fixes messy CSV files.
 
-An OpenEnv environment where an AI agent fixes messy CSV files.
-
-## Tasks
-- **Easy**: Fix missing values in employee dataset
-- **Medium**: Fix duplicates, type errors, formatting in product dataset  
-- **Hard**: Full multi-issue transaction dataset cleaning
 
 ## Usage
 ```python
@@ -33,3 +31,30 @@ async with CSVCleanerEnv(base_url="https://vishalsinghoo7-csv-cleaner-env.hf.spa
 - `POST /reset` — Start new episode
 - `POST /step` — Submit cleaned CSV
 - `GET /state` — Get current state
+---
+
+## ✅ What I Built
+
+| Component | Description | Status |
+|-----------|-------------|--------|
+| 🎯 **3 Tasks** | Easy, Medium, Hard CSV cleaning challenges | ✅ Done |
+| 🤖 **AI Graders** | Programmatic scoring 0.0 → 1.0 per task | ✅ Done |
+| 🔁 **OpenEnv API** | Full reset/step/state spec compliance | ✅ Done |
+| 📦 **Pydantic Models** | Typed Action, Observation, State models | ✅ Done |
+| 🐳 **Docker** | Containerized, builds and runs cleanly | ✅ Done |
+| 🤗 **HF Space** | Deployed and live on Hugging Face | ✅ Done |
+| ✅ **Validation** | 6/6 OpenEnv checks passed | ✅ Done |
+| 🧠 **Inference Script** | Baseline LLM agent via OpenAI client | ✅ Done |
+| 🌐 **Homepage** | Professional API homepage | ✅ Done |
+
+---
+
+## 👨‍💻 About the Creator
+
+| | |
+|---|---|
+| **Name** | Vishal Singh |
+| **Email** | vishalsingh.datasc@gmail.com |
+| **Hackathon** | OpenEnv Hackathon 2026 |
+| **Track** | Solo Warrior |
+| **Domain** | Data Cleaning / CSV Repair |
