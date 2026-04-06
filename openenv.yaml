@@ -1,0 +1,25 @@
+spec_version: 1
+name: csv-cleaner-env
+type: environment
+runtime: docker
+app: server.app:app
+port: 7860
+description: >
+  A real-world data cleaning environment where an AI agent
+  fixes messy CSV files with missing values, type errors,
+  duplicates, and formatting inconsistencies.
+tags:
+  - openenv
+  - data-cleaning
+  - csv
+  - real-world
+tasks:
+  - id: easy
+    description: Fix missing values in employee dataset
+    difficulty: easy
+  - id: medium
+    description: Fix duplicates, type errors, formatting in product dataset
+    difficulty: medium
+  - id: hard
+    description: Full multi-issue transaction dataset cleaning
+    difficulty: hard

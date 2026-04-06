@@ -1,0 +1,15 @@
+[project]
+name = "csv-cleaner-env"
+version = "0.1.0"
+description = "OpenEnv environment for CSV data cleaning tasks"
+requires-python = ">=3.10"
+
+[project.dependencies]
+dependencies = [
+    "openenv-core",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "pandas",
+    "openai",
+]
